@@ -1,7 +1,7 @@
 # eth namespace
 Additions to the eth namespace include functions to query the node for more information, and better understand the blockchain state. 
 
-### eth_callBundle
+## eth_callBundle
 (TODO)
 
 ## eth_getCompactBlock
