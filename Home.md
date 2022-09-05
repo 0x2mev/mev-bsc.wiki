@@ -4,3 +4,4 @@ This wiki contains information about additional rpc methods added for searchers.
 ## [eth namespace](https://github.com/Code0x2/mev-bsc/wiki/eth)
 * [eth_callBundle](https://github.com/Code0x2/mev-bsc/wiki/eth#eth_callbundle)
 * [eth_getCompactBlock](https://github.com/Code0x2/mev-bsc/wiki/eth#eth_getcompactblock)
+* [eth_multicall](https://github.com/0x2mev/mev-bsc/wiki/eth#eth_multicall)
