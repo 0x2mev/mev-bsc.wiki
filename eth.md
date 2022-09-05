@@ -22,3 +22,6 @@ Requests the node to fetch a block, but discarding most of the data of the block
 - `logs` If requested, an `Array` of compact logs, containing the `address, data, topics` fields of the log emitted. Otherwise `null`
 
 (TODO: examples)
+
+## eth_multicall
+(TODO)
